@@ -1,12 +1,70 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Course Platform</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دبلومة تصميم المواقع</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <h1>دبلومة تصميم المواقع (مدعمة من المركز التنموي للبرمجة)</h1>
+  </header>
+
+  <main class="container">
+    <section class="course">
+      <h2>احتراف تصميم المواقع من الصفر حتى الاحتراف</h2>
+      <p class="subtitle">شهادة معتمدة من مايكروسوفت</p>
+
+      <!-- فيديو -->
+      <div class="video-container">
+        <iframe src="https://drive.google.com/file/d/1THsHyTwRlmJLhnq4CjST_-KPUJ5x_Clx/preview" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+
+      <!-- زر واتساب تحت الفيديو -->
+      <div class="cta">
+        <a href="https://api.whatsapp.com/send/?phone=%2B201507285763&text&type=phone_number&app_absent=0" target="_blank" class="btn whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب للاشتراك
+        </a>
+      </div>
+
+      <!-- وصف -->
+      <h3>وصف الدبلومة</h3>
+      <p>
+        احتراف عالم البرمجة من الصفر وكيفية تصميم المواقع بكل سهولة. 
+        تستطيع ان تنتهي من الدبلومة في مدة صغيرة جدا اقل من شهر لتبدأ العمل وتحقق هدفك.
+      </p>
+
+      <h3>ماذا ستتعلم؟</h3>
+      <ul>
+        <li>أساسيات البرمجة وكيفية البدء بكل سهولة</li>
+        <li>HTML - أساسيات ووسوم مهمة</li>
+        <li>CSS - التصميم والاستجابة responsiveness</li>
+        <li>تصميم واجهات المستخدم وواجهات الشركات</li>
+        <li>مشروعات عملية حقيقية لتطبيق ما تعلمته</li>
+      </ul>
+
+      <h3>اعتماد الدبلومة</h3>
+      <p>
+        <img src="ms-logo.png" alt="Microsoft" class="logo"> شهادة معتمدة من مايكروسوفت مرتبطة بوزارة التربية والتعليم فرع القليوبية
+      </p>
+    </section>
+  </main>
+
+  <!-- شريط ثابت أسفل الشاشة -->
+  <div class="fixed-bar">
+    <div class="price">
+      <span class="current">560 ج</span>
+      <span class="old">2000 ج</span>
+    </div>
+    <a href="https://api.whatsapp.com/send/?phone=%2B201507285763&text&type=phone_number&app_absent=0" target="_blank" class="btn whatsapp">
+      <i class="fa-brands fa-whatsapp"></i> تواصل واتساب للاشتراك
+    </a>
+  </div>
+
+  <footer class="footer">
+    © 2025 المركز التنموي للبرمجة
+  </footer>
+</body>
 </html>
